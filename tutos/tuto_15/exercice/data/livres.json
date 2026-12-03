@@ -1,0 +1,43 @@
+
+[
+    {
+        "id": 1,
+        "titre": "Le Petit Prince",
+        "auteur": "Antoine de Saint-Exupéry",
+        "categorie": "Roman",
+        "annee": 1943,
+        "disponibilite": true
+    },
+    {
+        "id": 2,
+        "titre": "Les Misérables",
+        "auteur": "Victor Hugo",
+        "categorie": "Roman",
+        "annee": 1862,
+        "disponibilite": false
+    },
+    {
+        "id": 3,
+        "titre": "L'Étranger",
+        "auteur": "Albert Camus",
+        "categorie": "Philosophie",
+        "annee": 1942,
+        "disponibilite": true
+    },
+    {
+        "id": 4,
+        "titre": "Le Rouge et le Noir",
+        "auteur": "Stendhal",
+        "categorie": "Roman",
+        "annee": 1830,
+        "disponibilite": true
+    },
+    {
+        "id": 5,
+        "titre": "L'Alchimiste",
+        "auteur": "Paulo Coelho",
+        "categorie": "Développement personnel",
+        "annee": 1988,
+        "disponibilite": false
+    }
+]
